@@ -1,0 +1,13 @@
+This project will create realtime chatapplication between sender and receiver.
+here first user have to register themself using their mobile number
+then user need to login themself with mobile number if the user is registered and verified by its given mobile number then user get acces token as response
+this is kind of authentication process.
+once the user is successfully login they are now part of the real time chatting app
+user can view their chat history and also manage their profile
+
+# project structure
+
+main.py ==> in this file i have created all required path operations and endpoints
+models.py ==> in this file all the pydentic models are listed
+dockerfile => dockerfile
+requirement.txt => requirement.txt file listed will the all python libraries that are need to require for this project

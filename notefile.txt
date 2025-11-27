@@ -1,0 +1,7 @@
+Please kindly review below note
+
+-> i have created login and registration for user registartion and login.the users details will store in postgres
+-> i have also created endpoint for websocket but not use mongo db for storing chat data in it. insted of 
+i have created dict with user mobile number and data
+-> i have created user profile endpoint for showing user data
+-> REad Receipts and typing indecators are pending
